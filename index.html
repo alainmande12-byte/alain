@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://alainmande12-byte.github.io/alain/">
 <meta property="og:image" content="https://alainmande12-byte.github.io/alain/photos/profil.jpg">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Alain Mukena Mande","jobTitle":"Géologue et topographe","url":"https://alainmande12-byte.github.io/alain/","email":"alainmande12@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lubumbashi","addressCountry":"CD"},"knowsLanguage":["fr","en","ln","sw"],"alumniOf":"Université de Lubumbashi"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Alain Mukena Mande","jobTitle":"Géologue et topographe","url":"https://alainmande12-byte.github.io/alain/","email":"alainmande12@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lubumbashi","addressCountry":"CD"},"knowsLanguage":["fr","en","ln","sw","es"],"alumniOf":"Université de Lubumbashi"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -193,6 +193,30 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
 .depth .mark{position:absolute;right:0;top:0;display:flex;align-items:center;gap:8px;transform:translateY(-50%);font-size:12px;font-weight:700;color:var(--head);font-variant-numeric:tabular-nums}
 .depth .mark::after{content:"";width:22px;height:3px;background:var(--accent);border-radius:2px}
 .depth .mark span{background:var(--card);border:1px solid var(--line);padding:2px 8px;border-radius:99px}
+
+/* Documents académiques */
+.lvl{font-size:12px;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:0 9px;line-height:1.7}
+.doccard{position:relative;overflow:hidden;display:flex;align-items:center;flex-wrap:wrap;gap:16px 20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px 22px;margin:8px 0 52px}
+.doccard::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--s1) 0 20%,var(--s2) 20% 40%,var(--s3) 40% 60%,var(--s4) 60% 80%,var(--s5) 80%)}
+.dicon{flex:none;display:grid;place-items:center;width:50px;height:50px;border-radius:14px;background:var(--surface);color:var(--accent)}
+.doccard .txt{flex:1 1 240px}
+.doccard h3{margin-bottom:2px}
+.doccard .btn{margin-left:auto}
+dialog.docs{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:28px 22px 22px;width:min(560px,92vw);max-width:92vw;max-height:86vh;overflow:auto}
+dialog.docs h3{font-size:26px;margin:0 44px 6px 0}
+dialog.docs .sub2{color:var(--muted);font-size:15px;margin:0 0 18px}
+dialog.docs button{position:absolute;top:14px;right:14px;width:38px;height:38px;font-size:22px;background:var(--surface);color:var(--ink)}
+.doclist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.docrow{display:flex;align-items:center;gap:14px;padding:13px 14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--bg);transition:border-color .2s,transform .2s}
+.docrow:hover{border-color:var(--accent);transform:translateY(-1px)}
+.docrow .ico{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:10px;background:var(--accent);color:var(--accent-ink);font-size:11px;font-weight:800}
+.docrow .dt{flex:1;display:flex;flex-direction:column;line-height:1.3;min-width:0}
+.docrow b{font-size:16px;font-weight:700}
+.docrow small{color:var(--muted);font-size:13.5px}
+.docrow .go{color:var(--accent);font-weight:800;font-size:18px}
+.docrow .soon{display:none;font-style:normal;font-size:12.5px;color:var(--accent);margin-top:2px}
+.docrow.off{opacity:.6;pointer-events:none}
+.docrow.off .soon{display:block}
 .fade{transition:opacity .25s}
 .swapping main,.swapping header .hero-copy{opacity:0}
 </style>
@@ -234,7 +258,7 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
       <dl class="facts">
         <div><dt data-en="Currently">En ce moment</dt><dd data-en="Geologist, Manono Lithium">Géologue, Manono Lithium</dd></div>
         <div><dt data-en="Field experience">Terrain</dt><dd data-en="DR Congo and Zambia">RD Congo et Zambie</dd></div>
-        <div><dt data-en="Languages">Langues</dt><dd data-en="French, English, Lingala, Kiswahili">Français, anglais, lingala, kiswahili</dd></div>
+        <div><dt data-en="Languages">Langues</dt><dd data-en="French, English, Lingala, Kiswahili, Spanish (A2)">Français, anglais, lingala, kiswahili, espagnol (A2)</dd></div>
       </dl>
     </div>
     <div class="portrait">
@@ -334,6 +358,14 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
 <section id="formation">
   <div class="wrap">
     <h2 data-en="Education and training">Formation</h2>
+    <div class="doccard">
+      <span class="dicon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+      <div class="txt">
+        <h3 data-en="My academic documents">Mes documents académiques</h3>
+        <p class="meta" data-en="6 documents: diplomas, surveying brevet, attestations and certificates.">6 documents : diplômes, brevet de topographie, attestations et certificats.</p>
+      </div>
+      <button class="btn primary" id="opendocs" type="button" data-en="Open the folder">Ouvrir le dossier</button>
+    </div>
     <div class="cols2">
       <div>
         <h3 class="sub" data-en="Degrees">Diplômes</h3>
@@ -365,7 +397,7 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
             </ul></li>
           <li><div class="head"><h3>CISCO, CompTIA</h3><span class="date" data-en="May – Jul 2026">mai – juil. 2026</span></div><p class="meta" data-en="LinkedIn Learning, California, USA">LinkedIn Learning, Californie, USA</p></li>
           <li><div class="head"><h3 data-en="GIS tools (Geographic Information Systems)">Outils SIG (Systèmes d’Information Géographique)</h3><span class="date" data-en="Mar – Aug 2024">mars – août 2024</span></div><p class="meta" data-en="Online course, Udemy">Cours en ligne, Udemy</p>
-            <ul><li data-en="Mapping software (ArcGIS, QGIS) and modelling software (Surpac, Leapfrog).">Logiciels de cartographie (ArcGIS, QGIS) et de modélisation (Surpac, Leapfrog).</li></ul></li>
+            <ul><li data-en="Mapping software (ArcGIS Pro, QGIS) and modelling software (Surpac, Leapfrog).">Logiciels de cartographie (ArcGIS Pro, QGIS) et de modélisation (Surpac, Leapfrog).</li></ul></li>
           <li><div class="head"><h3>Leadership and management</h3><span class="date" data-en="Aug – Oct 2025">août – oct. 2025</span></div><p class="meta" data-en="Congo Entrepreneurs Network, Lubumbashi">Réseau des entrepreneurs du Congo, Lubumbashi</p></li>
           <li><div class="head"><h3 data-en="English">Anglais</h3><span class="date" data-en="May – Oct 2019">mai – oct. 2019</span></div><p class="meta">Bright Red Bird Center, Lubumbashi</p></li>
         </ul>
@@ -383,12 +415,14 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
         <ul class="meters">
           <li><div class="top"><span data-en="Geological exploration">Exploration géologique</span></div><div class="track"><span class="fill" style="--v:80%"></span></div></li>
           <li><div class="top"><span data-en="Topographic survey">Levé topographique</span></div><div class="track"><span class="fill" style="--v:80%"></span></div></li>
-          <li><div class="top"><span data-en="GIS (ArcGIS, QGIS, Surpac)">SIG (ArcGIS, QGIS, Surpac)</span></div><div class="track"><span class="fill" style="--v:60%"></span></div></li>
+          <li><div class="top"><span data-en="GIS (ArcGIS Pro, QGIS, Surpac)">SIG (ArcGIS Pro, QGIS, Surpac)</span></div><div class="track"><span class="fill" style="--v:60%"></span></div></li>
           <li><div class="top"><span data-en="Sampling, logging">Échantillonnage, logging</span></div><div class="track"><span class="fill" style="--v:80%"></span></div></li>
           <li><div class="top"><span>Microsoft Office</span></div><div class="track"><span class="fill" style="--v:100%"></span></div></li>
           <li><div class="top"><span data-en="IT and networks">IT et réseaux</span></div><div class="track"><span class="fill" style="--v:60%"></span></div></li>
           <li><div class="top"><span data-en="Machine learning and AI">Machine learning et IA</span></div><div class="track"><span class="fill" style="--v:80%"></span></div></li>
         </ul>
+        <h3 class="sub" style="margin-top:44px" data-en="Software">Logiciels</h3>
+        <ul class="tags"><li>ArcGIS Pro</li><li>QGIS</li><li>Surpac</li></ul>
       </div>
       <div>
         <h3 class="sub" data-en="Languages">Langues</h3>
@@ -397,7 +431,9 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
           <li><div class="top"><span data-en="English">Anglais</span></div><div class="track"><span class="fill" style="--v:100%"></span></div></li>
           <li><div class="top"><span>Lingala</span></div><div class="track"><span class="fill" style="--v:80%"></span></div></li>
           <li><div class="top"><span>Kiswahili</span></div><div class="track"><span class="fill" style="--v:80%"></span></div></li>
+          <li><div class="top"><span data-en="Spanish">Espagnol</span><span class="lvl">A2</span></div><div class="track"><span class="fill" style="--v:30%"></span></div></li>
         </ul>
+        <p class="meta" style="margin-top:14px" data-en="Spanish: level A2 (elementary). I can hold simple conversations on everyday topics.">Espagnol : niveau A2 (élémentaire). Je peux échanger sur des sujets simples du quotidien.</p>
         <h3 class="sub" style="margin-top:44px" data-en="Strengths">Qualités</h3>
         <ul class="tags">
           <li data-en="Teamwork">Travail d’équipe</li>
@@ -439,6 +475,19 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
 <footer><div class="wrap" data-en="Alain Mukena Mande, geologist and surveyor.">Alain Mukena Mande, géologue et topographe.</div></footer>
 
 <dialog id="lb"><button type="button" id="lbclose" aria-label="Fermer" data-aria-en="Close">×</button><img id="lbimg" alt=""><p id="lbcap"></p></dialog>
+<dialog id="docs" class="docs" aria-labelledby="docs-title">
+  <button type="button" id="docsclose" aria-label="Fermer" data-aria-en="Close">×</button>
+  <h3 id="docs-title" data-en="Academic documents">Documents académiques</h3>
+  <div class="sub2" data-en="Tap a document to open or download it.">Touchez un document pour l’ouvrir ou le télécharger.</div>
+  <ul class="doclist">
+    <li><a class="docrow" href="documents/diplome-geologie.pdf" target="_blank" rel="noopener" data-doc="documents/diplome-geologie"><span class="ico">PDF</span><span class="dt"><b data-en="Bachelor’s degree in geology">Diplôme de bachelier en géologie</b><small data-en="University of Lubumbashi">Université de Lubumbashi</small><em class="soon" data-en="Coming soon">Bientôt disponible</em></span><span class="go" aria-hidden="true">↗</span></a></li>
+    <li><a class="docrow" href="documents/brevet-topographie.pdf" target="_blank" rel="noopener" data-doc="documents/brevet-topographie"><span class="ico">PDF</span><span class="dt"><b data-en="Surveying diploma (Brevet)">Brevet en topographie</b><small data-en="National Institute of Professional Preparation (INPP)">Institut National de Préparation Professionnelle (INPP)</small><em class="soon" data-en="Coming soon">Bientôt disponible</em></span><span class="go" aria-hidden="true">↗</span></a></li>
+    <li><a class="docrow" href="documents/diplome-etat.pdf" target="_blank" rel="noopener" data-doc="documents/diplome-etat"><span class="ico">PDF</span><span class="dt"><b data-en="State diploma (baccalaureate)">Diplôme d’État (baccalauréat)</b><small data-en="Chemistry-biology">Chimie-biologie</small><em class="soon" data-en="Coming soon">Bientôt disponible</em></span><span class="go" aria-hidden="true">↗</span></a></li>
+    <li><a class="docrow" href="documents/attestation-topographie.pdf" target="_blank" rel="noopener" data-doc="documents/attestation-topographie"><span class="ico">PDF</span><span class="dt"><b data-en="Surveying training certificate">Attestation de formation en topographie</b><small data-en="October 2025">Octobre 2025</small><em class="soon" data-en="Coming soon">Bientôt disponible</em></span><span class="go" aria-hidden="true">↗</span></a></li>
+    <li><a class="docrow" href="documents/certificat-anglais.pdf" target="_blank" rel="noopener" data-doc="documents/certificat-anglais"><span class="ico">PDF</span><span class="dt"><b data-en="English proficiency certificate">Certificat de compétence en anglais</b><small data-en="October 2019">Octobre 2019</small><em class="soon" data-en="Coming soon">Bientôt disponible</em></span><span class="go" aria-hidden="true">↗</span></a></li>
+    <li><a class="docrow" href="documents/autres-certificats.pdf" target="_blank" rel="noopener" data-doc="documents/autres-certificats"><span class="ico">PDF</span><span class="dt"><b data-en="Other training certificates">Autres certificats de formation</b><small data-en="IT, GIS, machine learning, leadership">IT, SIG, machine learning, leadership</small><em class="soon" data-en="Coming soon">Bientôt disponible</em></span><span class="go" aria-hidden="true">↗</span></a></li>
+  </ul>
+</dialog>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -535,6 +584,27 @@ footer .wrap{border-top:1px solid rgba(255,255,255,.12);padding-top:22px}
   });
   document.getElementById('lbclose').addEventListener('click',function(){lb.close();});
   lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+
+
+  /* Documents académiques */
+  var docs=document.getElementById('docs'),probed=false;
+  function probeDocs(){
+    if(probed)return;probed=true;
+    var ex=['pdf','jpg','jpeg','png','PDF','JPG','PNG'];
+    document.querySelectorAll('.docrow').forEach(function(a){
+      var base=a.dataset.doc,i=0;
+      (function next(){
+        if(i>=ex.length){a.classList.add('off');return;}
+        fetch(base+'.'+ex[i],{method:'HEAD'}).then(function(r){
+          if(r.ok){a.href=base+'.'+ex[i];a.querySelector('.ico').textContent=ex[i].toUpperCase().replace('JPEG','JPG');}
+          else{i++;next();}
+        }).catch(function(){});
+      })();
+    });
+  }
+  document.getElementById('opendocs').addEventListener('click',function(){docs.showModal();probeDocs();});
+  document.getElementById('docsclose').addEventListener('click',function(){docs.close();});
+  docs.addEventListener('click',function(e){if(e.target===docs)docs.close();});
 
   /* Copier l'e-mail */
   var toast=document.getElementById('toast');
